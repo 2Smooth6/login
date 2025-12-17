@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>เข้าสู่ระบบ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-labelledby="loginTitle">
+      <header class="card__header">
+        <h1 id="loginTitle" class="card__title">เข้าสู่ระบบ</h1>
+        <p class="card__subtitle">ยินดีต้อนรับกลับมา 👋</p>
+      </header>
+
+      <form id="loginForm" class="form" novalidate>
+        <div class="field">
+          <label for="email">อีเมล</label>
+          <div class="input-wrap">
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="username"
+                   placeholder="name@example.com" required aria-describedby="emailError" />
+          </div>
+          <p id="emailError" class="field__error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">รหัสผ่าน</label>
+          <div class="input-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                   placeholder="••••••••" required minlength="6" aria-describedby="passwordError" />
+            <button type="button" id="togglePassword" class="toggle-password" aria-label="แสดงรหัสผ่าน" aria-pressed="false" title="แสดง/ซ่อนรหัสผ่าน">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+          <p id="passwordError" class="field__error" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="row">
+          <label class="checkbox">
+            <input id="remember" type="checkbox" />
+            <span>จดจำฉันในอุปกรณ์นี้</span>
+          </label>
+          <a class="link" href="#" title="ลืมรหัสผ่าน">ลืมรหัสผ่าน?</a>
+        </div>
+
+        <button id="submitBtn" class="btn btn--primary" type="submit">เข้าสู่ระบบ</button>
+        <p id="formStatus" class="form-status" aria-live="polite" role="status"></p>
+
+        <p class="muted">ยังไม่มีบัญชี?
+          <a class="link" href="#" title="สมัครสมาชิก">สมัครสมาชิก</a>
+        </p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <small>© 2025 Login UI</small>
+    </footer>
+  </main>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
